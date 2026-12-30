@@ -1,83 +1,25 @@
-# Xeus-Lite demo
+# Intelligence Artificielle — Fondements mathématiques et applications
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/xeus-lite-demo/notebooks/?path=demo.ipynb)
+Ce dépôt rassemble les **notebooks Jupyter interactifs** accompagnant l'ouvrage *Intelligence Artificielle — Fondements mathématiques et applications* (Maxime Najac, sous la direction de J. Grifone).
 
-This GitHub template allows you to create deployments of JupyterLite with a custom set of conda packages.
+Tous les notebooks sont rédigés en **`NumPy` pur** (sans bibliothèque externe de *deep learning*) afin de coller au plus près des notations mathématiques du livre.
 
-## 💡 How to make your own deployment
+## Lancer les notebooks en ligne (sans installation)
 
-Creating a new deployment can be done in three easy steps:
+Accédez directement à l'environnement interactif dans votre navigateur (aucun compte requis) :
 
-**Step 1: Apply the GitHub template**
+- **Portail d'accueil (sommaire cliquable) :** [https://ia.algebre-lineaire.com/lab/index.html?path=00_accueil.ipynb](https://ia.algebre-lineaire.com/lab/index.html?path=00_accueil.ipynb)
 
-1. Click the **"Use this template"** button in the upper right corner of the GitHub repository.
-2. Choose a name for your project and select the GitHub organization where you want to create it.
-3. Then hit **"Create repository from template"** to finalize the setup.
+## Contenu du dossier `content/`
 
-**Step 2: Enable building the GitHub pages from GitHub actions.**
+1. `00_accueil.ipynb` — Page d'accueil, mode d'emploi et sommaire interactif.
+2. `chapitre_01_espaces_euclidiens.ipynb` — Espaces euclidiens, plongements, similarité cosinus et matrice de Gram.
+3. `chapitre_02_projection_moindres_carres.ipynb` — Projection orthogonale, moindres carrés, pseudo-inverse et régularisation de Tikhonov.
+4. `chapitre_03_reduction_svd_acp.ipynb` — Théorème spectral, SVD, approximation de rang faible, ACP et débruitage.
+5. `chapitre_04_calcul_differentiel_optimisation.ipynb` — Différentielle, gradients matriciels, GD, SGD, moment de Polyak et Adam.
+6. `chapitre_05_reseaux_neurones_retropropagation.ipynb` — Activations, softmax, initialisations Glorot/He, rétropropagation et régularisation.
+7. `chapitre_06_attention_transformer.ipynb` — Auto-attention, multi-têtes, RoPE, masquage causal, RMSNorm et bloc Transformer.
 
-1. Once your repository is created, enable GitHub Pages by configuring GitHub Actions. This will build and deploy your site automatically.
-2. Your deployment will be accessible at the following URL: https://{USERNAME}.github.io/{DEMO_REPO_NAME}.
+## Utilisation en local (optionnel)
 
-**Step 3: Customize your conda environment**
-
-1. Update your ``environment.yml`` file to include the required packages.
-2. This ensures that your environment has all the necessary dependencies.
-
-## 🎬 Visual Guide
-
-For a step-by-step visual guide, check out the screencast below:
-
-![Deploy your own](deploy.gif)
-
-## 📦 How to install kernels and packages
-
-You can install specific kernels and extra packages by adding them to the ``environment.yml`` file.
-
-See https://jupyterlite-xeus.readthedocs.io/en/latest/environment.html for more documentation.
-
-### Example 1: JupyterLite with NumPy and Matplotlib
-
-To create a JupyterLite deployment with NumPy and Matplotlib pre-installed, edit the ``environment.yml`` file as follows:
-
-```yml
-name: xeus-kernel
-channels:
-  - https://repo.prefix.dev/emscripten-forge-dev
-  - https://repo.prefix.dev/conda-forge
-dependencies:
-  - xeus-python
-  - numpy
-  - matplotlib
-```
-
-### Example 2: JupyterLite with R and coursekata
-
-To use the R kernel and the coursekata package, edit the environment.yml file as follows:
-
-```yml
-name: xeus-kernel
-channels:
-  - https://repo.prefix.dev/emscripten-forge-dev
-  - https://repo.prefix.dev/conda-forge
-dependencies:
-  - xeus-r
-  - r-coursekata
-```
-
-### Example 3: JupyterLite with C++
-
-To use the C++ kernel, edit the environment.yml file as follows:
-
-```yml
-name: xeus-kernel
-channels:
-  - https://repo.prefix.dev/emscripten-forge-dev
-  - https://repo.prefix.dev/conda-forge
-dependencies:
-  - xeus-cpp
-```
-
-## 📦 How to install other jupyterlite plugins
-
-If you want to install jupyterlite plugins, e.g. `jupyterlite-terminal`, add those plugins to the `.github/build-environment.yml` file.
+Si vous préférez travailler hors ligne sur votre ordinateur (par exemple avec **Anaconda**), il vous suffit de télécharger ce dépôt puis d'ouvrir `content/00_accueil.ipynb` dans JupyterLab.
